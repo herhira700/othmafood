@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 2px;
+    scroll-behavior: smooth;
+}
+
+.home {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.3))  ,url("./assest/pexels-pixabay-260922.jpg");
+    background-position: center;
+    background-size: cover;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+nav {
+    background-color: white;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: rgb(240, 224, 4);
+}
+
+.logo {
+    font-size: 30px;
+}
+
+.logo span {
+    color: rgb(221, 30, 30);
+}
+
+.linked-list {
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+}
+
+.linked-list  a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 23px;
+}
+
+
+.linked-list a:hover {
+    transition: 0.5s;
+    color: orangered;
+}
+
+
+.home-right img {
+    width: 300px;
+    border-radius: 50%;
+}
+
+
+.home-left {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.home-left h1 {
+    color: white;
+    font-size: 55px;
+}
+
+.home-left p {
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.home-left  button , .btn-contact {
+    border: 0;
+    border-radius: 15px;
+    background-color: red;
+    padding: 12px 40px;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+}
+
+
+.home-left button, .btn-contact:hover {
+    transition: 0.5s;
+    color: black;
+    background-color: white;
+
+}
+
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 25px;
+}
+
+.about .about-right img {
+    width: 600px;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+
+.about-left p {
+    font-size: 20px;
+
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    margin: 30px;
+}
+
+
+.menu-card {
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background-color: yellow;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+.menu-card img {
+    width: 100%;
+    border-radius: 25px;
+    padding-bottom: 25px;
+}
+
+.menu-btn {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(17, 223, 17);
+    border: 0;
+    color: white;
+    font-size: 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+
+
+.menu-btn:hover {
+    transition: 0.5s;
+    background-color: white;
+    color: rgb(17, 223, 17);
+}
+
+.Contact-Us {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.form-contact {
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    padding: 40px;
+}
+
+.title {
+   display: flex;
+   justify-content: center;
+   font-size: 50px; 
+   padding: 10px;
+}
+
+.title-card {
+    color: rgb(189, 179, 179);
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact form {
+    background-color: rgb(0, 0, 0);
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 40px;
+} 
+
+.contact label {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+} 
+
+.form-input {
+    outline: none;
+    border: 0;
+    background-color: rgb(187, 176, 176);
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+}
+
+
+.footer {
+    background-color: black;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 50px;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+
+
